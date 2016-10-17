@@ -1,0 +1,3 @@
+This is an MP3 player that runs as a daemon on a Linux server. A playlist XML file contains a list of available songs along with metadata such as title, album, artist, genre, comment, year, and whether it is a favorite. Albums of songs are also organized within the playlist file. The daemon is controlled by a client, such as the jukeboxClient. Communication happens through a unix domain socket.
+
+Filtering of songs is possible for an album. Example: artist == SomeBand && year < 2000
